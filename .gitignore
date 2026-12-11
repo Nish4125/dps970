@@ -1,5 +1,8 @@
 __pycache__/
+.venv/
 out/
 *.pdf
 *.zip
 .DS_Store
+final_project/plant_disease/data/
+final_project/plant_disease/artifacts/train.log

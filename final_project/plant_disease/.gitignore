@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/
+# weights (~10 MB) are committed so the Streamlit demo runs after clone
