@@ -5,6 +5,8 @@ out/
 *.zip
 .DS_Store
 .vscode/
+.mplconfig/
+nltk_data/
 final_project/plant_disease/data/
 final_project/plant_disease/artifacts/train.log
 final_project/*.pptx
