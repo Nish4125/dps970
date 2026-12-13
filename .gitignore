@@ -4,5 +4,8 @@ out/
 *.pdf
 *.zip
 .DS_Store
+.vscode/
 final_project/plant_disease/data/
 final_project/plant_disease/artifacts/train.log
+final_project/*.pptx
+*.pyc
